@@ -1,38 +1,38 @@
 {
-  "ultima_coleta": "2026-11-23T19:56:58.856661+00:00",
-  "total_noticias": 3342,
+  "ultima_coleta": "2026-11-24T19:24:44.132192+00:00",
+  "total_noticias": 3325,
   "total_instituicoes": 153,
   "por_uf": {
-    "SP": 655,
-    "BA": 411,
+    "BA": 404,
+    "SP": 651,
+    "MG": 220,
+    "MT": 46,
+    "PR": 340,
+    "AL": 208,
     "PI": 34,
-    "PB": 210,
-    "RS": 194,
-    "AL": 210,
+    "RR": 199,
+    "PB": 201,
+    "PE": 104,
+    "RS": 195,
     "CE": 95,
-    "MG": 222,
-    "PR": 348,
-    "RJ": 270,
-    "PE": 99,
-    "MT": 43,
-    "AP": 26,
-    "ES": 91,
-    "GO": 55,
-    "PA": 91,
-    "RR": 197,
-    "MA": 19,
+    "GO": 56,
+    "PA": 90,
+    "RJ": 272,
+    "MA": 20,
     "TO": 37,
-    "MS": 35
+    "ES": 92,
+    "AP": 25,
+    "MS": 36
   },
   "por_tipo": {
-    "UE": 1161,
-    "IF": 872,
-    "UF": 1309
+    "IF": 879,
+    "UF": 1312,
+    "UE": 1134
   },
   "top_instituicoes": [
     {
       "sigla": "USP",
-      "total": 492
+      "total": 490
     },
     {
       "sigla": "IFBA",
@@ -40,35 +40,35 @@
     },
     {
       "sigla": "IFAL",
-      "total": 210
+      "total": 208
     },
     {
       "sigla": "UFSM",
-      "total": 151
-    },
-    {
-      "sigla": "UEPB",
-      "total": 117
+      "total": 150
     },
     {
       "sigla": "UNIRIO",
-      "total": 115
+      "total": 119
     },
     {
       "sigla": "IFF",
-      "total": 113
+      "total": 111
+    },
+    {
+      "sigla": "UEPB",
+      "total": 107
     },
     {
       "sigla": "UERR",
-      "total": 104
-    },
-    {
-      "sigla": "UFPR",
-      "total": 94
+      "total": 102
     },
     {
       "sigla": "UFPB",
-      "total": 93
+      "total": 94
+    },
+    {
+      "sigla": "UFPR",
+      "total": 92
     }
   ]
 }
