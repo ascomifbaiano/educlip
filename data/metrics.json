@@ -1,6 +1,6 @@
 {
-  "ultima_coleta": "2026-12-12T01:16:30.893526+00:00",
-  "total_noticias": 3690,
+  "ultima_coleta": "2026-12-12T23:48:31.517218+00:00",
+  "total_noticias": 3691,
   "total_instituicoes": 153,
   "por_uf": {
     "RS": 194,
@@ -11,7 +11,7 @@
     "RR": 212,
     "MG": 236,
     "PR": 368,
-    "GO": 56,
+    "GO": 57,
     "RJ": 302,
     "PE": 164,
     "TO": 22,
@@ -27,7 +27,7 @@
   "por_tipo": {
     "IF": 1023,
     "UE": 1251,
-    "UF": 1416
+    "UF": 1417
   },
   "top_instituicoes": [
     {
